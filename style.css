@@ -1,0 +1,77 @@
+.title{
+    background: linear-gradient(to right,#f58e08,#fafa66);
+    height: 50px;
+    padding: 30px;
+    width: 100%;
+}
+p{
+    padding-left: 100px;
+    padding-right: 100px;
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+.space{
+    padding-top: 30px;
+}
+hr{
+    width: 80%;
+}
+.image{
+    border: 50px;
+}
+footer{
+    background: linear-gradient(to right,#f58e08,#fafa66);
+    padding: 20px;
+
+}
+input{
+    text-align: center;
+    width: 70%;
+
+}
+nav{
+    background-color: black;
+    color: #ffffff;
+    padding: 15px;
+}
+h1,ul,li{
+    display: inline;
+}
+ul{
+    margin-left: 70%;
+}
+*{
+    margin: 0px;
+    padding: 0px;
+}
+li{
+    color: gray;
+    cursor: pointer;
+}
+li:hover{
+    color: white;
+}
+.products{
+    display: inline-block;
+}
+.box{
+    display: inline-block;
+    border-width: 2px;
+    border-style: solid;
+    width: 220;
+}
+input{
+    width: 60%;
+    padding: 15px;
+}
+.nav-link:hover {
+    color: white;             
+  }
+/*.emailcontent{
+    display: inline-block;
+
+}
+.emailimg{
+    display: inline-block;
+
+}
